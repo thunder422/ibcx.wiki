@@ -12,11 +12,11 @@ The primary development platform is Linux. The list of tools being used for IBCX
   * Older versions should work (1.7+)
 * Linux Mint 13 LTS
   * Equivalent to Ubunutu 12.04 LTS
-  * With toolchains repostory for newer versions of GCC
+  * With [toolchains repostory](http://ppa.launchpad.net/ubuntu-toolchain-r/test/ubuntu/) for newer versions of GCC
   * Will also be tested on Linux Mint 17.3 LTS (equivalent to Ubuntu 14.04.4 LTS)
   * Windows will be added soon, version(s) to be determined
 * VIM 7.4.1816 (for editing)
-  * The best source code and general text editor ;-)
+  * The best source code and general text editor :wink:
   * Any text editor can be used
 * Qt Cross Platform GUI Toolkit
   * GUI development not currently planned (distance future)
