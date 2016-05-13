@@ -10,24 +10,24 @@ Using CTest gives the ability for additional options.  The tests can be run mult
 ```
 ctest -j4
 ```
-This will run the tests faster, which will become more important as the number of tests increase.  A subset of the tests can be run by using the ```-R``` option with a regular expression (quotes are necessary so that the shell does not try to do expansion of the expression):
+This will run the tests faster, which will become more important as the number of unit tests increase.  A subset of the tests can be run by using the ```-R``` option with a regular expression (quotes are necessary so that the shell does not try to do expansion of the expression):
 ```
 ctest -R "parser*"
 ```
-Will run all the tests that start with ```parser```.  Both of these options can be combined.  CTest has many more options (see ```ctest --help```).  This also works on Windows in either the MinGW Shell or the DOS Prompt.
+This command will only run the tests that start with ```parser```.  Both of these options can be combined.  CTest has many more options (see ```ctest --help```).  This also works on Windows in either the MinGW Shell or the DOS Prompt.
 
 #### Catch
-If CTest reports a failing test, the Catch unit test program can be run to identify the failing test(s), which will give the line number(s) of the test(s) that failed.  The Catch unit test program also has several options.  Use the ```-l``` option to see the list of tests:
+If CTest reports a failing test, the output of the Catch unit test program can be found in the build directory in the ```Testing/Temporary/LastTest.log``` file can be used to identify the failing test(s).  The Catch unit test program can also be run directly, which will color code the output.  The Catch unit test program also has several options.  Use the ```-l``` option to see the list of tests:
 ```
-unittest -l
+unittestprogram -l
 ```
 Using the ```-t``` option will give an abbreviated list of just the test tag names.  A specific test can by tag name by specifying the tag name on the command line:
 ```
-unittest "[tagname]"
+unittestprogram "[tagname]"
 ```
-Note that the quotes are not strictly required, but for some reason some tag names don't work without the quotes (possibly interference with brackets on bash).  Use the ```-s``` option to output all of the tests including the passing and failing tests (useful for seeing that all of the tests are running):
+Note that the quotes are not strictly required, but for some reason some tag names don't work without the quotes (possibly interference with brackets in bash).  Use the ```-s``` option to output all of the tests (assertions) performed including the passing and failing tests (useful for seeing that all of the tests are running):
 ```
-unittest -s
+unittestprogram -s
 ```
 There are more options, use the ```-h``` option for a complete list of options.
 ***

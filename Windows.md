@@ -1,7 +1,7 @@
-Full details coming soon, this page will list details for building and testing under Windows.
+Full details coming soon, this page will list details for installation of necessary programs, building, testing and running under Windows.
 
 ### Building on Windows XP:
-The following procedures were tested using CMake 2.8.9, git 1.7.11 and MinGW with GCC 4.8.1 (versions that were used during IBCP development).  First, these programs need to be found by the command line shells, therefore, the following should be **added** to the PATH environment variable (_My Computer_, _Properties_, _Advanced_, _Environment Variables_ under _System Variables_):
+The following procedures were tested using CMake 2.8.9, git 1.7.11 and MinGW with GCC 4.8.1 (versions that were used during IBCP development).  First, these programs need to be found by the command line shells, therefore, the following need to be **added** to the PATH environment variable (_My Computer_, _Properties_, _Advanced_, _Environment Variables_ under _System Variables_):
 
 ```
 ;C:\Program Files\CMake 2.8\bin;C:\Program Files\Git\bin;C:\MinGW\bin
@@ -13,7 +13,7 @@ Proceed the same as for Linux except the specific make file generator needs to b
 ```
 cmake -G "MSYS Makefiles" ..
 ```
-Continue building the same as for Linux.
+Continue building and testing the same as for Linux.
 
 ##### From DOS Prompt:
 Proceed the same as for Linux expect the specific make file generator needs to be selected when running CMake:
