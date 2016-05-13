@@ -14,7 +14,7 @@ These steps are repeated as development progresses. This repository will still u
 
 ## Testing
 
-The Catch unit test platform will be used for developing the tests. Catch is easy to use and only consists of a single header file. The programs will be created under CMake and are run with CTest.
+The [Catch](https://github.com/philsquared/Catch) unit test platform will be used for developing the tests. Catch is easy to use and only consists of a single header file. The programs will be created under CMake and are run with CTest.
 
 ## Notes
 
