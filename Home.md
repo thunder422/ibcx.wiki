@@ -29,4 +29,6 @@ Work has started on paring numerical constants.  Unlike with IBCP where each com
 ## More Information
 
 * [Tools](Tools) - list of tools being used
-* [Building](Building) - details on building 
+* [Building](Building) - details on building
+* [Testing](Testing) - details on testing
+ 
