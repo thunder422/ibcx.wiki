@@ -30,4 +30,4 @@ The primary development platform is Linux. The list of tools being used for IBCX
   * Separate LCOV (1.12) for report generation (with GenHTML)
 
 ***
-[Home](https://github.com/thunder422/ibcx/wiki)
+[Home](../wiki)
