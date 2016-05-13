@@ -8,7 +8,7 @@ The primary development platform is Linux. The list of tools being used for IBCX
   * Will also be tested on version 3.5.2
 * git 2.8.2
   * Software revision control
-  * Repository hosted on GitHub
+  * Repository hosted here on [GitHub](../../ibcx)
   * Older versions should work (1.7+)
 * Linux Mint 13 LTS
   * Equivalent to Ubunutu 12.04 LTS
