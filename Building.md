@@ -14,8 +14,8 @@ Build the project:
 
     make
 
-See [Build Issues](../Build-Issues) for possible problems
-See [Testing](../Testing) for details on running the tests.
+See [Build Issues](Build-Issues) for possible problems
+See [Testing](Testing) for details on running the tests.
 
 ***
 [Home](../wiki)
