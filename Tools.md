@@ -1,5 +1,3 @@
-Tools
-
 The primary development platform is Linux. The list of tools being used for IBCX are listed here:
 
 * GCC 4.9
