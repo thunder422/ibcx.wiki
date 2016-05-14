@@ -33,4 +33,5 @@ Work has started on parsing numerical constants. Unlike with IBCP where each com
 * [Tools](Tools) - list of tools being used
 * [Building](Building) - details on building
 * [Testing](Testing) - details on testing
+* [Coverage](Coverage) - details on code coverage
 * [Windows](Windows) - details for development on Windows
