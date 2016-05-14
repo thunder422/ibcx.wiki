@@ -31,7 +31,7 @@ Use the common directory for the `lcov` command above, where a particular sub-di
 
 During development, coverage output will be generated repeatedly as development progresses.  By default, when converting the coverage information to HTML, the output files are put into the current (build) directory.  This just creates a cluttered mess in the build directory, so it is best to output into a difference directory.  If this directory is in the home directory, it will be easier to find from the browser when viewing.  The previous directory contents should be first cleared with the command:
 
-`rm -fr ~/Coverage/*
+`rm -fr ~/Coverage/*`
 
 The coverage information is converted to the HTML report to this directory with the command (the demangle option converts the unreadable mangled C++ function names to readable names found in the source code):
 
