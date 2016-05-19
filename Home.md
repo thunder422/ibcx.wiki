@@ -1,8 +1,8 @@
-Welcome to the ibcx (Interactive BASIC Compiler - Experimental) wiki!
+Welcome to the ibcx (Incremental BASIC Compiler Experiment) wiki!
 
 ## Purpose
 
-The Interactive BASIC Compiler Project ([IBCP](../ibcp)) code has gotten rather complicated. The code probably should be cleaned up (refactored). Also, while there are tests for the IBCP code, the test code is built into the program and activated with special command line options, test input files and expected test results files. This is not ideal and is problematic on Windows, and this is not a good substitute for proper unit tests.
+The code for Interactive BASIC Compiler Project ([IBCP](../ibcp)) code has become rather complicated. The code probably should be cleaned up (refactored). Also, while there are tests for the IBCP code, the test code is built into the program and activated with special command line options with test input files and expected test results files. This is not ideal and is problematic on Windows, and this is not a substitute for proper unit tests.
 
 This repository is a test bed for research of some new ideas for the conversion of BASIC code into the internal code. The Test Driven Development (TDD) methodology will be used, which consists of these three simple steps:
 
