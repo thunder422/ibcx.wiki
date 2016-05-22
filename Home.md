@@ -26,7 +26,7 @@ The git master/develop/topic branching model used for IBCP will also be used her
 
 ## Status
 
-The constant number parser has been completed. Work will now start on expression parsing, which initially will only consist of a single numeric constant. Following this will be command parsing, which initially will consist of a simple PRINT command, one taking nothing (output a blank line), and one taking a single numeric expression (output a single number).
+The constant number parser has been implemented, and a basic numeric expression parser has been implemented (parses a single numeric constant operand). Work will now start on a simple command parser for the a simple PRINT command. The PRINT command will support a blank line output or a single numeric expression value.
 
 This will be enough to run a [very] simple BASIC program. A small executable will be implemented that will take a BASIC source file, compile it and run it. The recreator will then be implemented to convert internal code back into the original BASIC source.  Full implementation of expressions will then commence.
 
