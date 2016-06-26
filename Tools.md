@@ -10,9 +10,10 @@ The primary development platform is Linux. The list of tools being used for IBCX
 * Testing - Catch 1.5.4
   * Since include header file
   * Integrates nicely with CTest
-* Code coverage tools - GCOV 4.9 / LCOV 1.12
+* Code coverage tools - GCOV 4.9 / LCOV 1.12-4-g04a3c0e
   * Part of the GCC compiler suite
   * Separate LCOV package for HTML report generation (with GenHTML)
+  * See below for LCOV package installation
 * Software revision control - git 2.8.2
   * Repository hosted here on [GitHub](../../ibcx)
   * Older versions should work (1.7+, 1.8+ required for QtCreator 4.0+)
@@ -31,6 +32,14 @@ The primary development platform is Linux. The list of tools being used for IBCX
   * GUI front-end to the GDB command line debugger
 * Qt Cross Platform GUI Toolkit
   * GUI development, but not in the immediate future
+
+#### LCOV Installation
+Version 1.12 of LCOV, the latest official release, contains a bug that sometimes occurs when filtering output (used on this project to remove coverage data of the standard libraries and of the Catch source file).  What occurs is that LCOV is not able to write the output file.  This was corrected in the LCOV repository.  This version is installed using these commands in an appropriate directory (like your home directory):
+
+```
+git clone https://github.com/linux-test-project/lcov.git
+sudo make install
+```
 
 ***
 [Home](../wiki)
