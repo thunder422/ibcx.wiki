@@ -28,7 +28,7 @@ The git master/develop/topic branching model used for IBCP will also be used her
 
 The core components (compiler, recreator, and executer) have been implemented with support for numerical constants, simple PRINT command (blank line and a single expression), and the END command.  A small executable has been implemented that will take a BASIC source file, compile it, recreate it if selected, and run it.
 
-Expressions and all of the numerical operators is currently being implemented.  The simple PRINT command implemented will be used for the testing of the expressions (compiling, recreation and execution).  All of the operators have been implemented (math, comparison, and logic).  Functions are currently being implemented.
+Expressions are currently being implemented.  The simple PRINT command implemented will be used for the testing of the expressions (compiling, recreation and execution).  All of the numeric operators (math, comparison, and logic) and the non-string numerical functions (math, convert, multi-type and random) have been implemented.  String expressions are currently being implemented.
 
 ## More Information
 
